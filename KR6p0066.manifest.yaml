@@ -1,0 +1,497 @@
+canonical_identifier: bkk:krp/KR6p0066/v1
+canonical_location: https://kanripo.org/bkk/KR6p0066/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 西方直指
+  identifiers:
+    alt_id:
+    - X61n1163
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X61/X61n1163.xml
+    old_id: X61n1163
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0066_000.yaml, hash: 'sha256:32fba3a03693665e6436ddbdc554b96522d0f79049c87ec6eed810e0b17f6340'}
+  - {seq: 1, filename: KR6p0066_001.yaml, hash: 'sha256:ef6622a12156e7abfb33a8bb3c75a9aaba447fa7e0769c737fe0b395db288512'}
+  - {seq: 2, filename: KR6p0066_002.yaml, hash: 'sha256:fd8b41a1e1a21c580204627fc364fb2d2c043eee76145a10e78dfd6de97c8f74'}
+  - {seq: 3, filename: KR6p0066_003.yaml, hash: 'sha256:e47347fceea19280098555a8362632868628afd25214baeb1dbd4f33cb38c2e5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0066_000.markers.yaml, hash: 'sha256:792612353295f883ddd952cf2df68612f43c93aa51925484778854efcb703626'}
+  - {seq: 1, role: markers, filename: assets/KR6p0066_001.markers.yaml, hash: 'sha256:147fe339cab315f3307d27e657c29d3ae4c5a1b3a402ba0857ff0b2a9a599c8e'}
+  - {seq: 2, role: markers, filename: assets/KR6p0066_002.markers.yaml, hash: 'sha256:2dbf1d61901fb11e2579ad93521f61aed1c3fc2e666a82e571409a49b50a9972'}
+  - {seq: 3, role: markers, filename: assets/KR6p0066_003.markers.yaml, hash: 'sha256:47c777f993cdbc8ddc7839ba5b90a99b5a8459d4e51e42c689413066439f161a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6p0066_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1163-A 刊西方直指敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0066_X_000-mulu-2
+    span:
+    - front
+    - 122
+    - 122
+  label: No. 1163-B 西方直指序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0066_X_000-mulu-3
+    span:
+    - front
+    - 657
+    - 657
+  label: 西方直指目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 6727
+  label: 西方直指卷之上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 淨土因地
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-2
+    span:
+    - body
+    - 246
+    - 246
+  label: 淨土功果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-3
+    span:
+    - body
+    - 437
+    - 437
+  label: 淨土儀式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-4
+    span:
+    - body
+    - 695
+    - 695
+  label: 淨土願文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-5
+    span:
+    - body
+    - 1271
+    - 1271
+  label: 淨土辨疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-6
+    span:
+    - body
+    - 1275
+    - 1275
+  label: 歸元直指選
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-7
+    span:
+    - body
+    - 2248
+    - 2248
+  label: 天台智者十疑論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-8
+    span:
+    - body
+    - 2255
+    - 2255
+  label: 淨土指歸選
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-9
+    span:
+    - body
+    - 2260
+    - 2260
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-10
+    span:
+    - body
+    - 2371
+    - 2371
+  label: 十六妙觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-11
+    span:
+    - body
+    - 2446
+    - 2446
+  label: 一心三觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-12
+    span:
+    - body
+    - 2552
+    - 2552
+  label: 心觀為宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-13
+    span:
+    - body
+    - 2957
+    - 2957
+  label: 念佛通別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-14
+    span:
+    - body
+    - 3236
+    - 3236
+  label: 四土
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-15
+    span:
+    - body
+    - 3466
+    - 3466
+  label: 淨土唯心
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-16
+    span:
+    - body
+    - 3668
+    - 3668
+  label: 以理奪事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-17
+    span:
+    - body
+    - 3814
+    - 3814
+  label: 般舟三力
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-18
+    span:
+    - body
+    - 4025
+    - 4025
+  label: 水澄月現
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-19
+    span:
+    - body
+    - 4200
+    - 4200
+  label: 廣狹自在
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-20
+    span:
+    - body
+    - 4239
+    - 4239
+  label: 古今無間
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-21
+    span:
+    - body
+    - 4288
+    - 4288
+  label: 一心不亂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-22
+    span:
+    - body
+    - 4499
+    - 4499
+  label: 日用繫緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-23
+    span:
+    - body
+    - 4728
+    - 4728
+  label: 睡時入觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-24
+    span:
+    - body
+    - 4910
+    - 4910
+  label: 撥無因果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0066_X_001-mulu-25
+    span:
+    - body
+    - 5364
+    - 5364
+  label: 壽禪師無我論
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0066_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 9117
+  label: 西方直指卷之中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0066_X_002-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 經論指歸
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0066_X_002-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 經論指歸
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0066_X_002-mulu-3
+    span:
+    - body
+    - 1459
+    - 1459
+  label: 命終善惡感報優劣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0066_X_002-mulu-4
+    span:
+    - body
+    - 2074
+    - 2074
+  label: 十種障難
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0066_X_002-mulu-5
+    span:
+    - body
+    - 2229
+    - 2229
+  label: 祖師指歸
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0066_X_002-mulu-6
+    span:
+    - body
+    - 2233
+    - 2233
+  label: 祖師指歸
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0066_X_002-mulu-7
+    span:
+    - body
+    - 8310
+    - 8310
+  label: 三大聖人現身勸人修淨業
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0066_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 4042
+  label: 西方直指卷之下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0066_X_003-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 往生證驗
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0066_X_003-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 誦經往生
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0066_X_003-mulu-3
+    span:
+    - body
+    - 1050
+    - 1050
+  label: 持名往生
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0066_X_003-mulu-4
+    span:
+    - body
+    - 2255
+    - 2255
+  label: 往生持戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0066_X_003-mulu-5
+    span:
+    - body
+    - 2259
+    - 2259
+  label: 口業勸戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0066_X_003-mulu-6
+    span:
+    - body
+    - 2416
+    - 2416
+  label: 永嘉集淫戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0066_X_003-mulu-7
+    span:
+    - body
+    - 2695
+    - 2695
+  label: 戒殺臆說
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0066_X_003-mulu-8
+    span:
+    - body
+    - 3622
+    - 3622
+  label: No. 1163-C 題西方直指
+  type: mulu
+  level: 1
+hash: sha256:fa1277cd08becc79dfb72832c95c0f646110e002d9f2ab5ffc5f0f4bcc1cbcd2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
