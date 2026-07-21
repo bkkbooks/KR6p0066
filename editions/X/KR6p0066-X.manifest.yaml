@@ -19,12 +19,12 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0066_000-X.yaml, hash: 'sha256:c57401ed02969ecc5b08fe2476bf0c7079652f082494892cb3fb56593009004f'}
+  - {seq: 0, filename: KR6p0066_000-X.yaml, hash: 'sha256:9efe970455aef77961c74b1aea44c25710bb64362896d08eddd616c8e78066f8'}
   - {seq: 1, filename: KR6p0066_001-X.yaml, hash: 'sha256:d17056de52666feaf283f3fb41f71e01f55394ce00ddfba54375a79b625a44f8'}
   - {seq: 2, filename: KR6p0066_002-X.yaml, hash: 'sha256:513ba218308cb235704f6fa89b313be0c04ccec225a68ab4bd1e9564f82e3b29'}
   - {seq: 3, filename: KR6p0066_003-X.yaml, hash: 'sha256:951d3a874f00637f32910d0a5498ec0969a47a854975b65b6e0f5d94ddb36e21'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0066_000-X.markers.yaml, hash: 'sha256:72bae528f31de45ed6ceddeb57ec09a5baf09b648a40c22dfada5bce932128a6'}
+  - {seq: 0, role: markers, filename: assets/KR6p0066_000-X.markers.yaml, hash: 'sha256:d6e9d5f73e3f1ca11600a5d95fc71e58138d6df8d3add60452d8bbd3b9c294b8'}
   - {seq: 1, role: markers, filename: assets/KR6p0066_001-X.markers.yaml, hash: 'sha256:537ed998b5de9954b73a94e0e5c24a1877f2fb83471e080c14409d4f9d9b6394'}
   - {seq: 2, role: markers, filename: assets/KR6p0066_002-X.markers.yaml, hash: 'sha256:956d400e234a38aeca2fc381023bb4393c08b9acd6d58b2a33f0d7e402f9aad3'}
   - {seq: 3, role: markers, filename: assets/KR6p0066_003-X.markers.yaml, hash: 'sha256:e4c5a057ea1b860a17e446679e20020e3052ff1476c3d6bacee4785d8ec0c82a'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0066_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1163-A 刊西方直指敘
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0066_X_000-mulu-2
     span:
-    - front
+    - body
     - 122
     - 122
   label: No. 1163-B 西方直指序
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0066_X_000-mulu-3
     span:
-    - front
+    - body
     - 657
     - 657
   label: 西方直指目錄
@@ -489,4 +489,4 @@ table_of_contents:
   label: No. 1163-C 題西方直指
   type: mulu
   level: 1
-hash: sha256:338752d95dea72c83c3263bb3b8aab5982eb6a55436478caf9ea8a073e294a7b
+hash: sha256:776ca1cad863ab7554b793950b920e7f35f3a60aca79a12e47f2bd8951a70a90
